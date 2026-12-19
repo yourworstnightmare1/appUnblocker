@@ -1,7 +1,7 @@
 <p align="center">
 <img width="512" alt="appunblocker_icn" src="https://github.com/user-attachments/assets/9b6aaedf-32a5-4fb5-84e9-b97c1f49d138" />
 </p>
-
+i know this is electron slop im redoing the whole app to have native swift (macos) and winui (windows) so it doesnt look horrible and run poor on low end systems
 # appUnblocker
 Open (almost) any executable file without administrator.
 
